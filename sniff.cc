@@ -42,6 +42,7 @@
 
 #include <vector>
 #include <map>
+#include <string>
 std::map<int, std::string> files;
 
 #define printf(args...) fprintf(stderr, args)
